@@ -1,0 +1,1 @@
+Thu Dec  3 11:37:24 UTC 2026: private.sh 권한 500으로 변경
